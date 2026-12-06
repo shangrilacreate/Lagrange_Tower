@@ -1,0 +1,535 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Side B：✨ Episode 24：青白き共鳴と魔紅の外套 ―― 銀貨の行方と、石段の別れ // 天頂迷宮ラグランジュの塔『揺籃の淵からの双曲線』</title>
+  <style>
+    :root {
+      --bg-deep: #120f0d;
+      --bg-stone: #1b1613;
+      --bg-card: #241e19;
+      --bg-parchment: #2b231d;
+      --gold-bright: #f2cc6e;
+      --gold-antique: #b89246;
+      --gold-dim: #6e5528;
+      --emerald-astral: #4ce8c6;
+      --crimson-seal: #d9534f;
+      --text-main: #ede3d2;
+      --text-muted: #b0a18c;
+      --border-brass: #4f3d24;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: var(--bg-deep);
+      background-image: radial-gradient(circle at 50% 0%, #2a211b 0%, #120f0d 75%);
+      color: var(--text-main);
+      font-family: "Palatino Linotype", "Book Antiqua", "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+      padding: 28px 16px;
+      line-height: 1.8;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    /* Classic MMORPG Ornate Header */
+    header {
+      text-align: center;
+      border: 2px solid var(--gold-dim);
+      background: linear-gradient(180deg, #251e18 0%, #171310 100%);
+      padding: 24px 20px;
+      margin-bottom: 24px;
+      border-radius: 4px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7), inset 0 0 18px rgba(184, 146, 70, 0.12);
+      position: relative;
+    }
+    .guild-crest {
+      font-size: 0.8rem;
+      letter-spacing: 3px;
+      color: var(--gold-antique);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 1.85rem;
+      color: var(--gold-bright);
+      letter-spacing: 2px;
+      text-shadow: 0 2px 10px rgba(242, 204, 110, 0.35);
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 720px;
+      margin: 0 auto 18px auto;
+    }
+
+    /* Hero Banner Image (Lagrandulum) */
+    .hero-frame {
+      margin: 14px auto 4px auto;
+      max-width: 880px;
+      border: 2px solid var(--gold-antique);
+      border-radius: 3px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.85);
+      background: #000;
+      position: relative;
+    }
+    .hero-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .hero-caption {
+      background: rgba(18, 15, 13, 0.88);
+      border-top: 1px solid var(--gold-dim);
+      padding: 8px 14px;
+      font-size: 0.82rem;
+      color: var(--emerald-astral);
+      text-align: center;
+      letter-spacing: 0.5px;
+    }
+
+    /* MMORPG Guild Ledger Navigation Tabs */
+    .nav-bar {
+      display: flex;
+      justify-content: center;
+      border-bottom: 2px solid var(--gold-dim);
+      margin-bottom: 26px;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .nav-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .tab-btn {
+      background: linear-gradient(180deg, #2a221c 0%, #1b1612 100%);
+      border: 1px solid var(--border-brass);
+      border-bottom: none;
+      color: var(--text-muted);
+      padding: 10px 18px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border-radius: 4px 4px 0 0;
+    }
+    .tab-btn:hover {
+      color: var(--gold-bright);
+      border-color: var(--gold-antique);
+      background: #302720;
+    }
+    .tab-btn.active {
+      background: linear-gradient(180deg, #3b2f24 0%, #241e19 100%);
+      color: var(--gold-bright);
+      border-color: var(--gold-bright);
+      font-weight: bold;
+      box-shadow: inset 0 2px 0 var(--gold-bright);
+    }
+
+    /* Tab Content Panels */
+    .tab-panel {
+      display: none;
+    }
+    .tab-panel.active {
+      display: block;
+    }
+
+    /* Reading / Parchment Prose Styling */
+    .prose-container {
+      background: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      padding: 32px 28px;
+      border-radius: 4px;
+      color: var(--text-main);
+      font-size: 1.03rem;
+      line-height: 2.0;
+      box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.5);
+    }
+    .prose-container h2 {
+      font-size: 1.38rem;
+      color: var(--gold-bright);
+      border-bottom: 1px solid var(--gold-dim);
+      padding-bottom: 10px;
+      margin: 26px 0 18px 0;
+    }
+    .prose-container h2:first-child {
+      margin-top: 0;
+    }
+    .prose-container h3 {
+      font-size: 1.12rem;
+      color: var(--emerald-astral);
+      margin: 24px 0 12px 0;
+    }
+    .prose-container p {
+      margin-bottom: 16px;
+      text-indent: 1em;
+    }
+    .prose-container ul {
+      margin: 12px 0 18px 26px;
+    }
+    .prose-container li {
+      margin-bottom: 10px;
+    }
+    .prose-container blockquote {
+      border-left: 3px solid var(--gold-antique);
+      padding: 12px 18px;
+      background: rgba(184, 146, 70, 0.08);
+      color: #d8cbb8;
+      margin: 16px 0 24px 0;
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+    /* Sub-Selector & Filter Buttons */
+    .log-selector, .filter-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .log-btn, .filter-btn, .zone-btn, .char-btn {
+      background: var(--bg-stone);
+      border: 1px solid var(--border-brass);
+      color: var(--text-muted);
+      padding: 8px 15px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      cursor: pointer;
+      border-radius: 3px;
+      transition: all 0.15s ease;
+    }
+    .log-btn:hover, .log-btn.active,
+    .filter-btn:hover, .filter-btn.active,
+    .zone-btn:hover, .zone-btn.active,
+    .char-btn:hover, .char-btn.active {
+      border-color: var(--gold-bright);
+      color: var(--gold-bright);
+      background: #2e241b;
+      font-weight: bold;
+      box-shadow: 0 0 10px rgba(242, 204, 110, 0.15);
+    }
+
+    /* Cards for Roster, Items, and Floor Atlas */
+    .lexicon-grid, .atlas-grid, .roster-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .item-entry, .floor-entry, .char-entry {
+      background: var(--bg-card);
+      border: 1px solid var(--border-brass);
+      border-left: 4px solid var(--gold-antique);
+      padding: 18px 22px;
+      border-radius: 3px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+    .item-entry[data-category="mgi"] { border-left-color: var(--emerald-astral); }
+    .item-entry[data-category="ration"] { border-left-color: var(--gold-bright); }
+    .item-entry[data-category="relic"] { border-left-color: var(--crimson-seal); }
+
+    .char-entry[data-tier="mundane"] { border-left-color: var(--gold-bright); }
+    .char-entry[data-tier="veteran"] { border-left-color: var(--emerald-astral); }
+    .char-entry[data-tier="staff"] { border-left-color: var(--crimson-seal); }
+
+    .floor-entry[data-zone="lower"] { border-left-color: var(--gold-antique); }
+    .floor-entry[data-zone="water"] { border-left-color: var(--emerald-astral); }
+    .floor-entry[data-zone="mid"] { border-left-color: var(--gold-bright); }
+    .floor-entry[data-zone="upper"] { border-left-color: #b388ff; }
+
+    .item-header, .floor-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid #382d24;
+      padding-bottom: 8px;
+    }
+    .item-name, .floor-name {
+      font-size: 1.15rem;
+      font-weight: bold;
+      color: var(--gold-bright);
+    }
+    .item-tag, .floor-tag {
+      font-size: 0.78rem;
+      color: var(--text-main);
+      background: rgba(184, 146, 70, 0.15);
+      padding: 2px 10px;
+      border: 1px solid var(--gold-dim);
+      border-radius: 2px;
+    }
+    .item-owner, .floor-summary {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+    .item-desc {
+      color: var(--text-main);
+      font-size: 0.96rem;
+      line-height: 1.85;
+    }
+
+    /* Sub-Location List inside Floor Card */
+    .location-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .loc-box {
+      background: var(--bg-parchment);
+      border: 1px solid #3d3127;
+      border-left: 3px solid var(--emerald-astral);
+      padding: 12px 16px;
+      border-radius: 3px;
+    }
+    .loc-title {
+      font-size: 0.96rem;
+      font-weight: bold;
+      color: var(--gold-bright);
+      margin-bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .loc-code {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: normal;
+      font-family: monospace;
+    }
+    .loc-desc {
+      color: var(--text-main);
+      font-size: 0.92rem;
+      line-height: 1.75;
+    }
+
+    footer {
+      margin-top: 52px;
+      border-top: 1px solid var(--gold-dim);
+      padding-top: 18px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+  </style>
+  <style>
+    a.tab-btn { text-decoration: none; display: inline-block; }
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-top: 10px;
+    }
+    .hub-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-brass);
+      border-top: 3px solid var(--gold-antique);
+      padding: 20px 22px;
+      border-radius: 4px;
+      text-decoration: none;
+      color: var(--text-main);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);
+    }
+    .hub-card:hover {
+      border-color: var(--gold-bright);
+      background: #282019;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(242, 204, 110, 0.18);
+    }
+    .hub-card-title {
+      font-size: 1.15rem;
+      font-weight: bold;
+      color: var(--gold-bright);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .hub-card-desc {
+      font-size: 0.92rem;
+      color: var(--text-main);
+      line-height: 1.75;
+      margin-bottom: 14px;
+    }
+    .hub-card-meta {
+      font-size: 0.8rem;
+      color: var(--emerald-astral);
+      border-top: 1px dashed #3d3127;
+      padding-top: 8px;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="guild-crest">⚔️ CHRONICLES OF LAGRANGE TOWER // KASIM &amp; FREYJA ⚔️</div>
+    <h1>天頂迷宮ラグランジュの塔</h1>
+    <div class="subtitle">
+      『揺籃の淵からの双曲線』―― ステータス画面も天の声も存在しない迷宮で、記憶を失った二人の漂着者が物理法則と知恵だけを頼りに生き延びる硬派サバイバル年代記。
+    </div>
+    
+  </header>
+
+  <div class="nav-bar">
+    <nav class="nav-tabs">
+      <a href="index.html" class="tab-btn">🏠 トップ (Index)</a>
+      <a href="story_kasim.html" class="tab-btn">🛡️ Side A：カシム編</a>
+      <a href="story_freyja.html" class="tab-btn active">🗡️ Side B：フレイア編</a>
+      <a href="characters.html" class="tab-btn">👥 登場人物・現在ステート</a>
+      <a href="world.html" class="tab-btn">⚖️ 舞台と3つの絶対法則</a>
+      <a href="bestiary.html" class="tab-btn">🐾 魔物・生態図鑑</a>
+    </nav>
+  </div>
+
+  <main class="tab-panel active">
+    <div class="prose-container" style="margin: 16px 0; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; align-items:center;">
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <a href="freyja_ep23.html" class="tab-btn">◀ 前の話</a>
+        <a href="story_freyja.html" class="tab-btn">📖 目次へ</a>
+        <a href="freyja_ep25.html" class="tab-btn">次の話 ▶</a>
+      </div>
+      <a href="kasim_ep24.html" class="tab-btn" style="border-color:var(--emerald-astral);">🛡️ Episode 24 カシム視点を読む</a>
+    </div>
+    <article class="prose-container" style="border-left: 4px solid var(--crimson-seal);">
+<h3 id="ep-1" style="color:var(--gold-bright); margin-top:24px; border-bottom:1px solid var(--border-brass); padding-bottom:6px;">✨ Episode 24：青白き共鳴と魔紅の外套 ―― 銀貨の行方と、石段の別れ</h3>
+<p>朝の陽射しが差し込み始めたエルファスの北門をくぐり抜け、フレイアと男は人通りの多い大通りを避けて東へと折れた。</p>
+<p>下町区画の入り組んだ石畳を進み、軒先に獣の角や古革の端切れが吊るされた路地裏――細工屋工房『銀の針』の前へ辿り着く。昨夜の壁越しの警戒で一睡もできなかったため、足取りは鉛のように重く、目の奥には鈍い痛みが残っていた。それでも、古びた暖簾（のれん）をくぐった瞬間に鼻へ抜ける鉄と革と油の匂いが、張り詰めていた神経をわずかに緩めてくれた。</p>
+<p>薄暗い作業場の奥で革の端切れを鞣（なめ）していた老職人が顔を上げ、片眼鏡の奥の目を細めて二人を迎えた。</p>
+<p>「おう、きっちり約束の朝に来たな。……待ってろ、今出してやる」</p>
+<p>老職人は作業台を離れて奥の棚へ向かい、厚手の麻布で丁寧に包まれた二つの包みを抱えて戻ってきた。</p>
+<p>「ほら、まずはお前さんの『白輝の小手』だ。こいつは純結晶から削り出した甲殻板を、手首の動きを殺さねえように細身の革帯と真鍮の留め具で組んである。……んで、こっちがお嬢ちゃんの『白輝装の手袋』だ。端材から引いた極細の白輝の糸を、薄く鞣した子鹿革に織り込んで、手の甲にだけ薄い板を噛ませてある」</p>
+<p>布が開かれた瞬間、薄暗い作業台の上に、氷の奥に月光を閉じ込めたような淡く澄んだ青白い光沢がふわりと浮かび上がった。</p>
+<p>フレイアは使い古した『革の半指手袋』を外し、差し出された新しい五本指の『白輝装の手袋』へ両手をゆっくりと滑り込ませた。</p>
+<p>その直後、フレイアの胸の奥で、かつて『紅牙の短剣』を初めて握りしめた時と同じ――冷たい革でも単なる鉱石でもない、温かく静かな馴染みの感覚がすっと魂の深部へ染み渡った。まるで最初から自分の皮膚の一部であったかのような、揺るぎない定着の感触だった。</p>
+<p>試しに指先を素早く曲げ伸ばしし、手のひらを強く握り締めてみる。薄い子鹿革越しに指先の感覚が驚くほど鋭く伝わり、これなら罠の留め具を探るにも、短剣の柄を握るにも一切の邪魔にならない。</p>
+<p>隣では、男も両手と前腕を覆う『白輝の小手』を装着して留め具を締め終えていた。二人は「具合はどうだ」「悪くない」と言葉少なに互いの手元へ視線を向け、それぞれ防具を掲げて確かめ合った――その瞬間、二人の動きが同時に止まった。</p>
+<p>男の前腕を包む『白輝の小手』と、フレイアの両手を覆う『白輝装の手袋』。どちらも同じひとつの純結晶から削り出されたため、薄暗い工房の中でまったく同じ淡い青白い光沢を放ち、まるで最初から二人で揃えて誂（あつら）えたかのような手装備になっていたのだ。</p>
+<p>ほんの一瞬だけ、二人の間に言葉にできない妙な間が流れた。</p>
+<p>（……別に、お揃いにしたつもりじゃないのに）</p>
+<p>フレイアは胸の内で小さくむず痒いものを感じ、フードの奥でわずかに視線を逸らすと、何事もなかったかのように両手をすっと下へ引っ込めた。隣でも男が咳払いひとつせず無言で両腕を下ろしている。</p>
+<p>「お待たせ！ じいちゃん、あの赤い外套の裾、魔力糸で留め終わったよ！」</p>
+<p>その気まずい沈黙を破るように、奥の仕立て部屋の暖簾を勢いよくかき分けて、明るい張りのある声が作業場へ飛び込んできた。</p>
+<p>現れたのは、二十代前半くらいの快活そうな女性だった。栗色の髪を作業の邪魔にならぬよう後ろで無造作にまとめ、紺色の布バンドで留めている。丈夫そうな仕事着の上には、裁ち鋏や糸切り、革の巻き尺、印付けのチョーク、木製の針刺しまでがぎっしりと刺さったポケット付きの大きな革エプロンを掛け、肘まで捲った袖の下の指先には、長年の針仕事や皮なめしでできたらしい小さなタコや生傷がいくつも刻まれていた。耳元で小さく揺れる銀と淡い色石の飾りも、おそらく自分で細工したものだろう。</p>
+<p>「ほら、あんたたちが例の『魔紅の布地』の持ち主ね。あたしはジニア、この頑固じいさんの孫で仕立てを担当したの。待たせてごめん、ちょうど今しがた最後のひと針が終わったところなんだから」</p>
+<p>ジニアは朗らかに笑いながら作業台へ歩み寄ると、腕に抱えていた落ち着いた艶を帯びた暗赤色のフード付き外套――『魔紅の外套』を広げてフレイアの前に差し出した。</p>
+<p>「さあ、羽織ってみて。肩幅も丈もじいちゃんの採寸通りに合わせてあるけど、ちゃんと動けるか確かめなきゃ」</p>
+<p>ジニアはフレイアが身構える間すら与えず、気さくな距離感のまま肩へ外套をふわりと掛け、襟元の留め具と肩の納まりを自分の指先でテキパキと整えた。</p>
+<p>「うん、ぴったり！ 体の線が見えないようにゆったり裁断してあるけど、腕を振り抜いたり屈んだりしても脇が突っ張らないでしょ？ 魔導の縫い針と魔力糸で芯までしっかり縫ってあるから、そんじょそこらの刃や牙じゃびくともしないわよ」</p>
+<p>老職人から採寸を引き継いでいる以上、ジニアも自分が普段男装して素性を隠していることは承知しているはずだった。だが、ジニアはそのことには一言も触れず、ただ職人として仕立ての具合だけを真っ直ぐに確かめる。その無粋さのない大人の気遣いに、フレイアは張り詰めていた肩の力をわずかに抜き、暗赤色のフードを被り直して腕を軽く回してみた。</p>
+<p>「……軽い。それに、動きやすいわ」</p>
+<p>「でしょ？ あたしが縫ったんだから当然よ」</p>
+<p>ジニアは満足そうに胸を張った――が、直後、外套の襟元を直そうとすぐ目の前からフレイアの顔を覗き込み、続けて横に立つ男の顔を見上げたところで、ピタリと動きを止めて目を丸くした。</p>
+<p>「……ちょっと。ほら、じいちゃん。あんたたちも、その顔色どうしたのよ？ まるで土気色じゃない！ ちゃんと寝てるの？」</p>
+<p>至近距離から遠慮なく覗き込まれ、矢継ぎ早に捲し立てられて、徹夜明けのフレイアも無口な男も思わずたじろいだ。</p>
+<p>「え、あ……いや、ちょっと昨夜は、その……」</p>
+<p>「……別に、平気よ」</p>
+<p>二人揃って言葉が詰まり、たどたどしい返事になる。目の下に濃い隈を作った二人の様子を訝しげに見つめながらも、奥で作業台へ戻った老職人が「まあ、生きて戻ってきてるだけ上等だろ。ほら、こいつが加工と仕立ての勘定だ」と木札を机に置いた。</p>
+<p>「甲殻の端材の下取りと、この前お前さんが置いていった『大黒煤スライムの巨大核の破片』を差し引いて、小手と手袋と外套の全部ひっくるめて『銀貨八枚』だ。ひとり『銀貨四枚』ずつだな」</p>
+<p>驚くほど良心的な値付けだった。あれだけの希少結晶と魔紅の布地を加工して銀貨八枚で済むなど、常連として気に入ってくれているこの工房でなければあり得ない。</p>
+<p>「ありがとうございます。……本当に、助かります」</p>
+<p>男が即座に革袋から『銀貨四枚』を抜き出して作業台の上に並べた。</p>
+<p>続けてフレイアも、新しい『白輝装の手袋』をはめたまま、腰帯の奥へ押し込んでいた重い革袋へ手を差し入れた。</p>
+<p>だが、昨夜真横の壁の向こうに余所者が泊まり、文字通り一睡もできなかった疲労が指先の感覚をわずかに鈍らせていた。革袋の奥に眠る『金貨三枚』の束が外から見えないよう袋の口を隠したまま、手探りで銀貨四枚だけを抜き出そうと焦った、その拍子だった。</p>
+<p>――ちりん、と乾いた高い金属音が響き、銀貨の一枚が指先から滑り落ちて、工房の板張りの床を転がった。</p>
+<p>「っ……」</p>
+<p>フレイアがハッとして身を屈めようとした、その一瞬よりも早く。</p>
+<p>すぐ隣に立っていたジニアの視線が、床の銀貨ではなく、二人の腰元――粗末な布や新しい暗赤色の外套の下で不自然に重く膨らみ、少し動くだけでずっしりと沈みそうな革袋の膨らみへと、鋭く吸い寄せられた。</p>
+<p>さっきまでの朗らかなおしゃべり口調が、一瞬で消えた。ジニアは声のトーンを半音下げ、目を細めて二人を交互に睨みつける。</p>
+<p>「……ちょっと待ちなさいよ」</p>
+<p>ジニアが腰に手を当て、呆れと怒りの混じった声で詰め寄った。</p>
+<p>「あんたたち、まさかとは思うけど……『白輝鉱』を売った代金、そのまま腰にぶら下げて持ち歩いてるの！？」</p>
+<p>図星を突かれ、フレイアも男も言葉を失ってその場に固まった。</p>
+<p>奥で革の端材を揃えていた老職人もぴたりと手を止め、片眼鏡を外さんばかりの驚いた顔で二人の腰元を見返した。</p>
+<p>「おいおい、嘘だろお前ら……。まさか、一昨日ギルドで換金した金貨を、二晩もそのまま懐に抱えて山ん中の宿にいたのか！？」</p>
+<p>「そりゃ顔色も土気色になるわけよ！」とジニアが両手を腰に当てて呆れ返った。「そんな重いもの腰に抱え込んでたら、宿にいたっておちおち眠れもしないでしょ！ ……ねえ、あんたたち、まさか中心広場の銀行にある『保管庫』を知らないの？ 冒険者はみんな使ってるわよ？」</p>
+<p>「銀行の……保管庫、ですか」</p>
+<p>男が思わず正直に聞き返すと、フレイアも黙って頷くしかなかった。ジニアは目を丸くして固まり、やがて男の擦り切れた貫頭衣や、使い込まれた古い麻袋、フレイアの履き潰しかけた旅支度を見回して、「ああ」と独りで大きく頷いた。</p>
+<p>「……そうか。あんたたち、ずっとエルファスの外にいたんだっけ。じいちゃんから聞いたわよ、北の山を越えたコルン村の方から来てたって。街にろくに居つかなかったなら、銀行の仕組みを知る機会もなかったわけだ」</p>
+<p>勝手にそう早とちりして納得したジニアは、床に落ちていた銀貨を一枚拾い上げてフレイアの残りの銀貨三枚と一緒に受け取ると、そのまま二人の背中をポンポンと叩いて暖簾の方へ押し出した。</p>
+<p>「ほら、もうお渡しは全部終わり！ おつりの心配もいらないわ。それより、そんな大金抱えて路地をうろついてる場合じゃないんだから、今すぐ中心広場の銀行へ行って『保管庫』に預けなさい。冒険者ギルドの認識票さえあれば誰でも使えるんだから。……ほら、行った行った！」</p>
+<p>老職人も「まったく、肝が太いんだか抜けてるんだか……気をつけて行けよ」と苦笑しながら手を振る。二人はジニアの勢いに圧倒されたまま、短く頭を下げて細工屋の暖簾をくぐり抜けた。</p>
+<p>＊　　　　　　　　＊　　　　　　　　＊</p>
+<p>新しい五本指の『白輝装の手袋』と暗赤色の『魔紅の外套』を身につけたフレイアは、『白輝の小手』を装着した男と並んで、ジニアに言われた通り中心広場へと向かった。</p>
+<p>日が高くなり始めた円形広場の北側――衛兵たちの姿が絶えない一角に、白く重厚な石造りの建物『銀行』が建っていた。</p>
+<p>厚い扉をくぐって中へ入ると、大通りの喧騒が嘘のように静まり返った石造りのロビーが広がっている。</p>
+<p>窓口で『冒険者ギルドの鉛の認識票』を提示すると、黒服の行員は二人の名前も、性別も、大金の出所も一切詮索することなく、手慣れた手つきで手続きを済ませ、銀行の奥にずらりと並んだ独立した石造りの個室ブースへとそれぞれ一人で案内した。</p>
+<p>重い木戸を内側から閉めると、周囲の視線も物音も完全に遮断された。</p>
+<p>フレイアは壁際に据え付けられた滑らかな魔導触媒の台座を見つめ、指示された通りに右手から『白輝装の手袋』を外して、素手の指先をそっと台座へ翳した。</p>
+<p>瞬間、自身の内側に流れる微かな魔力の波長に反応したかのように、無機質な石と金属の枠組みが低く小さな音を立てて滑らかに組み替わり、壁の中から頑丈な箱型の『魂魄連動保管庫（こんぱくれんどうほかんこ）』が姿を現した。</p>
+<p>扉を開き、腰帯の奥から小さな革袋を引きずり出す。</p>
+<p>中から取り出したのは、ずっしりと重い三枚の金貨。当座の生活費として手元に残す『銀貨一枚と銅貨二十六枚』だけを革袋へ戻し、三枚の金貨を保管庫の冷たい底へと静かに納めた。</p>
+<p>扉を閉めて再び触媒に手を翳すと、保管庫は音もなく元の何もない石壁へと戻っていく。</p>
+<p>その瞬間、フレイアは狭い個室の中で、肩から重い鉄の鎖を下ろしたかのように心の底から深く、長い安堵の息を吐き出した。</p>
+<p>一昨日、ギルドの買取窓口で受け取ってからずっと腰に鉛のように食い込み、裏の森の逃走でも、昨夜の壁越しの不眠の中でも、片時も意識から離れなかった大金の呪縛。それが今、誰にも覗かれることのない安全な場所へ移されたのだ。</p>
+<p>（……これでやっと、今夜は自分の部屋でまともに眠れる）</p>
+<p>手袋をはめ直して個室の扉を開け、ロビーへ戻ると、向かい側のブースからも『白輝の小手』を装着した男が静かに出てくるところだった。男の肩からも、張り詰めた緊張がすっと抜け落ちているのが分かった。</p>
+<p>二人は無言で目配せし、銀行の重厚な正面玄関をくぐり抜けて、朝の陽射しが降り注ぐ広い石段を並んで下りていった。</p>
+<p>石段を下りきった表通りの端で、二人の足が同時に止まった。</p>
+<p>朝の風に乗って、露店のパンの匂いや荷馬車の轍（わだち）の音、冒険者たちの賑やかな声が流れてくる。</p>
+<p>振り返れば、あの白い砂の閉鎖空間で『大顎白百足』と死闘を繰り広げてから、実にひと月近くが経っていた。</p>
+<p>光の振り子の下へ降りてからの飢餓、裏の森、大炭坑、コルン村での十日間のソロ稼ぎ、シルト坑・地下下層での共闘と石臼の精製契約、大黒煤スライムへの雪辱、白輝鉱の採掘と換金、腐泥沼の逆襲、そして今朝の防具の受け取りと、銀行への預け入れ。</p>
+<p>二人が交わしたすべての約束と、一銅貨の狂いもない精算が、今この場所で完全に終わったのだ。</p>
+<p>これ以上、互いに縛り合う理由も、同じ屋根の下で動く必要もない。もともと誰にも頼らず、背中を預けずに生きてきたソロ同士にとって、ここが自然な区切りだった。</p>
+<p>別れ際、フレイアはふと、これだけ長く生死の境を共に越えてきながら、一度も相手の名前すら知らなかったことに気づいた。隣の男もまた、同じことを考えていたようだった。</p>
+<p>朝の喧騒から半歩外れた石段の下で、二人はいまさらのように顔を見合わせ、初めて互いの名を口にした。</p>
+<p>「……フレイアよ」</p>
+<p>暗赤色のフードの奥から、わずかに乾いた、それでいてどこか澄んだ自分の声が響いた。</p>
+<p>男は一瞬だけその名を胸の内に落とすように目を細め、短く頷き返した。</p>
+<p>「……俺は、カシムだ」</p>
+<p>カシム。それが、あの白い砂の底からずっと隣にいた男の名前だった。</p>
+<p>甘い感情も、名残惜しい湿っぽさも一切ない。ただ、泥だらけの極貧からここまで生き延びてきた互いへの確かな敬意と信頼だけが、静かな空気の中に滲んでいた。</p>
+<p>「それじゃあ、またな」</p>
+<p>カシムが短く告げると、フレイアも暗赤色のフードの縁をわずかに下げて無言で応えた。</p>
+<p>二人はそこで互いに背中を向け、朝の雑踏の中へと、それぞれのソロの足取りで別々の方向へ歩き出した。</p>
+<h4 style="color:var(--emerald-astral); margin-top:18px; font-size:1.08rem;">【現在ステート：フレイア（Episode 24 終了時）】</h4>
+<ul style="margin:8px 0 12px 20px;">
+<li><strong>HP / 身体状態</strong>: <strong>無傷・睡眠不足（目の下に薄い隈・疲労小）</strong>。昨夜の寝不足は残るものの、大金所持の呪縛から解放されたことで精神的な疲労が大きく和らいだ。</li>
+<li><strong>所持金</strong>:</li>
+<li><strong>手元</strong>: <strong>銀貨 1枚・銅貨 26枚</strong>（※合計 126銅貨相当。Episode 23終了時の金貨3枚・銀貨5枚・銅貨26枚から、細工屋工房『銀の針』へ加工・仕立て賃の半額分［銀貨4枚］を支払い、エルファス銀行の『魂魄連動保管庫』へ［金貨3枚］を預け入れたため、当座の生活費として銀貨1枚・銅貨26枚を手元に保持）。</li>
+<li><strong>エルファス銀行『魂魄連動保管庫（俗称：保管庫）』預入中</strong>: <strong>金貨 3枚</strong>（合計 3,000銅貨相当。本人の魂魄波長でのみ開閉可能な安全資産）。</li>
+<li><strong>所持品と劣化度</strong>:</li>
+<li><strong>【ソウルバインド主力武器・防具（現在装備中）】</strong>:</li>
+<li><strong>紅牙の短剣（初回ソウルバインド品）</strong>: 状態：極めて良好（劣化なし）。</li>
+<li><strong>白輝装の手袋（両手分・五本指仕様・新規ソウルバインド定着）</strong>: 細工屋工房『銀の針』の老職人が純結晶の端材から引いた極細の白輝の糸と薄い子鹿革・甲の薄板で仕立てた防護手袋。装着と同時に魂へ馴染む感覚を確認（状態：新品・極めて良好）。</li>
+<li><strong>【その他現在装備・荷袋収納品（すべて運搬中）】</strong>:</li>
+<li><strong>魔紅の外套（暗赤色・フード付き防護外套）</strong>: 細工屋工房『銀の針』のジニアが魔導の縫い針と魔力糸で仕立てた特級防具。体格を隠しつつ動きやすい（状態：新品・極めて良好）。</li>
+<li><strong>鉄鋲付きの革靴・古い灰色の麻布・黒ずんだ厚手の麻布・粗末な麻の貫頭衣・清潔な肌着</strong>: 着用・保持（※旧『革の半指手袋』は役目を終えて荷袋へ収納）。</li>
+<li><strong>大きな麻袋（背負って運搬中）</strong>: 初期の薄い革靴（予備）・替えの毛布等、松脂の携帯松明（残り1本強）、予備の火打ち石、携帯用の小砥石（×1）、白い石灰石の欠片を収納（※カシムへ貸したまま二人とも忘れている『黒曜頁岩のナイフ』はカシムの荷袋内の石臼道具布の中に包まれたまま）。</li>
+<li><strong>冒険者ギルドの鉛の認識票（ランクE）・小さな革袋</strong>: 保持。</li>
+<li><strong>発現済み隠れスキル・特性（※UI不在のため本人未自覚）</strong>:</li>
+<li><strong>『残滓看破（ざんしかんぱ）』</strong>: 新装備の装着感や銀行ブースの魔導触媒の仕組みを静かに見極め、安全に資産を隔離した。</li>
+<li><strong>精神状態</strong>: 大金の呪縛から完全に解放され、心の底から安堵している。すべての精算と契約を終え、エルファスで新たな宿とソロでの生活拠点を確保する段階に入った。</li>
+<li><strong>『カシム』への認識</strong>: 初めて名前を知り、すべての精算と契約を一銅貨の曇りもなく終えて石段の下で別れた、頼もしい元共闘相手。</li>
+<li><strong>現在地</strong>: 大都市エルファス・中心広場の銀行正面石段の下（カシムと別れ、ソロとして新たな宿や生活拠点を求めて歩き出したところ）。</li>
+</ul>
+
+    </article>
+    <div class="prose-container" style="margin: 16px 0; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; align-items:center;">
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <a href="freyja_ep23.html" class="tab-btn">◀ 前の話</a>
+        <a href="story_freyja.html" class="tab-btn">📖 目次へ</a>
+        <a href="freyja_ep25.html" class="tab-btn">次の話 ▶</a>
+      </div>
+      <a href="kasim_ep24.html" class="tab-btn" style="border-color:var(--emerald-astral);">🛡️ Episode 24 カシム視点を読む</a>
+    </div>
+  </main>
+
+  <footer>
+    Lagrange Tower Web Archive // 最終検疫ビルド: 2026-12-06 18:41
+  </footer>
+</body>
+</html>
